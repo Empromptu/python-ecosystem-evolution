@@ -46,6 +46,16 @@ The comparison of both networks demonstrates a fundamental shift in the ecosyste
 * **Community Detection:** Implementation of the **Louvain Algorithm** to detect functional clusters.
 * **Textual Analysis:** Generation of WordClouds from package descriptions to identify community-specific themes.
 
+## ⚙️ Installation & Usage
+```bash
+pip install -r requirements.txt
+```
+Download the datasets from Zenodo ([10.5281/zenodo.18912507](https://doi.org/10.5281/zenodo.18912507)) into `data/` (see `data/README.md`), then run:
+```bash
+python main.py                  # network analysis
+python degree_distribution.py   # in/out-degree CCDF plot
+```
+
 ## 📚 Bibliography
 * [1] Gullikson, Kevin. (2016). *Python Dependency Analysis*.
 * [2] Chugh, V. (2025). *Tutorial de pandas en Python: La guía definitiva para principiantes*. Datacamp.

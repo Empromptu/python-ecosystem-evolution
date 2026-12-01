@@ -1,0 +1,10 @@
+pandas
+pyarrow
+numpy
+networkx
+python-louvain
+matplotlib
+wordcloud
+simplemma
+# Optional: power-law fit in degree_distribution.py
+powerlaw
